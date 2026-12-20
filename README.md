@@ -85,6 +85,8 @@ dotnet run --project src/CCSWE.AppManager.DeviceOwner.Console -- --serial <seria
 
 ## Development
 
+To contribute, start with [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ### Tech stack
 
 - **.NET** / C# — target framework in `src/Directory.Build.props`, SDK pinned via `global.json`

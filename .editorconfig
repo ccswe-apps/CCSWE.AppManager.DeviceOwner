@@ -3,3 +3,6 @@ root = true
 # Apply to all XAML/Axaml files
 [*.{axaml,xaml}]
 resharper_xaml_style_class_not_found_highlighting = none
+# Avalonia XAML compiler diagnostics promoted from warning (codes: Avalonia's AvaloniaXamlDiagnosticCodes)
+# Obsolete
+avalonia_xaml_diagnostic.AVLN5001.severity = error

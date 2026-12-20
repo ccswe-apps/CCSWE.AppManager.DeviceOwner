@@ -9,7 +9,7 @@
              x:Class="CCSWE.AppManager.DeviceOwner.Desktop.DeviceOwner.DevicePickerCard"
              x:DataType="vm:MainWindowViewModel">
 
-    <theme:Card Classes="Elevated">
+    <theme:MaterialCard Classes="Elevated">
         <StackPanel Spacing="12">
             <Grid ColumnDefinitions="*,Auto">
                 <StackPanel Grid.Column="0" Spacing="2">
@@ -52,6 +52,6 @@
                 </ComboBox.ItemTemplate>
             </ComboBox>
         </StackPanel>
-    </theme:Card>
+    </theme:MaterialCard>
 
 </UserControl>

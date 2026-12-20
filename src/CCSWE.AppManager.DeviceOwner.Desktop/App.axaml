@@ -9,9 +9,9 @@
         <!-- Standalone Material 3 theme: supplies the whole control surface itself, no separate base theme required. -->
         <theme:MaterialTheme DensityStyle="Compact" />
 
-        <!-- App card convention: the standard surface is an elevated Card with a 1px OutlineVariant hairline.
-             Defined once here so every Classes="Elevated" Card matches. -->
-        <Style Selector="theme|Card.Elevated">
+        <!-- App card convention: the standard surface is an elevated MaterialCard with a 1px OutlineVariant hairline.
+             Defined once here so every Classes="Elevated" MaterialCard matches. -->
+        <Style Selector="theme|MaterialCard.Elevated">
             <Setter Property="BorderBrush" Value="{DynamicResource OutlineVariant}"/>
             <Setter Property="BorderThickness" Value="1"/>
         </Style>

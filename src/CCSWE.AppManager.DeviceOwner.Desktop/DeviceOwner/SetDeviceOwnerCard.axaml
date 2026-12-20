@@ -8,7 +8,7 @@
              x:Class="CCSWE.AppManager.DeviceOwner.Desktop.DeviceOwner.SetDeviceOwnerCard"
              x:DataType="vm:MainWindowViewModel">
 
-    <theme:Card Classes="Elevated">
+    <theme:MaterialCard Classes="Elevated">
         <StackPanel Spacing="16">
             <StackPanel Orientation="Horizontal" Spacing="12">
                 <PathIcon Data="{StaticResource IconAndroidLogo}" Width="24" Height="24"
@@ -25,6 +25,6 @@
                     Content="Set device owner"
                     Command="{Binding SetDeviceOwnerCommand}"/>
         </StackPanel>
-    </theme:Card>
+    </theme:MaterialCard>
 
 </UserControl>

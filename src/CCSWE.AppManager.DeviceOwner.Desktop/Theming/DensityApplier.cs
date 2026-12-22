@@ -9,11 +9,9 @@ public sealed class DensityApplier : IDensityApplier
 {
     public void Apply(AppDensity density)
     {
-        // The Material theme lives in Application.Styles; flipping its DensityStyle re-resolves every
-        // dimension DynamicResource live, with no restart.
-        if (Application.Current?.Styles.OfType<MaterialTheme>().FirstOrDefault() is { } theme)
+        if (Application.Current is { } app)
         {
-            theme.DensityStyle = ToStyle(density);
+            MaterialTheme.SetDensityStyle(app, ToStyle(density));
         }
     }
 
